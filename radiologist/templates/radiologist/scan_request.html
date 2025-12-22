@@ -1,0 +1,25 @@
+{% extends 'radiologist/base.html' %}
+
+{% block content %}
+<h1>Scan Requests</h1>
+
+<table>
+    <tr>
+        <th>Patient ID</th>
+        <th>Scan Type</th>
+        <th>Doctor ID</th>
+        <th>Action</th>
+    </tr>
+
+    {% for request in requests %}
+    <tr>
+        <td>{{ request.patientID }}</td>
+        <td>{{ request.ScanType }}</td>
+        <td>{{ request.doctorID }}</td>
+        <td>
+            <a href="{% url 'reserve_scan' request.id %}">Reserve</a>
+        </td>
+    </tr>
+    {% endfor %}
+</table>
+{% endblock %}

@@ -1,0 +1,14 @@
+{% extends 'radiologist/base.html' %}
+
+{% block content %}
+<h1>Write Report</h1>
+
+<form method="post">
+    {% csrf_token %}
+
+    <label>Report:</label><br>
+    <textarea name="report_text" rows="6"></textarea><br><br>
+
+    <button type="submit">Submit Report</button>
+</form>
+{% endblock %}
