@@ -1,0 +1,25 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Radiology System</title>
+    <link rel="stylesheet" href="{% static 'radiologist/style.css' %}">
+</head>
+<body>
+
+    <div class="navbar">
+        <h2>Radiology Department</h2>
+        <a href="{% url 'radiologist_dashboard' %}">Dashboard</a>
+        <a href="{% url 'machine_list' %}">Machines</a>
+<!--        <a href="{% url 'scan_requests' %}">Scan Requests</a>-->
+        <a href="{% url 'confirmed_scans' %}">Confirmed Scans</a>
+    </div>
+
+
+    <div class="content">
+        {% block content %}
+        {% endblock %}
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,32 @@
+{% extends 'radiologist/base.html' %}
+
+{% block content %}
+<h1>Confirmed Scan Appointments</h1>
+
+<table border="1" cellpadding="8">
+    <tr>
+        <th>Patient ID</th>
+        <th>Machine</th>
+        <th>Location</th>
+        <th>Start Time</th>
+        <th>End Time</th>
+        <th>Radiologist</th>
+    </tr>
+
+    {% for res in reservations %}
+    <tr>
+        <td>{{ res.patientID }}</td>
+        <td>{{ res.machine.Mtype }}</td>
+        <td>{{ res.machine.MLocation }}</td>
+        <td>{{ res.Stime }}</td>
+        <td>{{ res.Etime }}</td>
+        <td>{{ res.radiologist }}</td>
+    </tr>
+    {% empty %}
+    <tr>
+        <td colspan="6">No confirmed scans yet</td>
+    </tr>
+    {% endfor %}
+</table>
+
+{% endblock %}

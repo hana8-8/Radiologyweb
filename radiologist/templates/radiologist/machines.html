@@ -1,0 +1,34 @@
+{% extends 'radiologist/base.html' %}
+
+{% block content %}
+<h1>Machines</h1>
+
+<table border="1" cellpadding="8">
+    <tr>
+        <th>Type</th>
+        <th>Location</th>
+        <th>Status</th>
+        <th>Comment</th>
+        <th>Action</th>
+    </tr>
+
+    {% for machine in machines %}
+    <tr>
+        <td>{{ machine.Mtype }}</td>
+        <td>{{ machine.MLocation }}</td>
+        <td>{{ machine.Mstatus }}</td>
+        <td>{{ machine.comment }}</td>
+        <td>
+            <a href="{% url 'update_machine' machine.id %}">
+                <button type="button">Update</button>
+            </a>
+        </td>
+    </tr>
+    {% empty %}
+    <tr>
+        <td colspan="5">No machines found</td>
+    </tr>
+    {% endfor %}
+</table>
+
+{% endblock %}
