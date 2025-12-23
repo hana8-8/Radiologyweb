@@ -1,0 +1,143 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Radiology Center System</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: white;
+        }
+
+        .navbar {
+            background-color: #6495ED; /* Cornflower blue */
+            padding: 15px 30px;
+            color: white;
+        }
+
+        .navbar h1 {
+            margin: 0;
+            font-size: 24px;
+        }
+
+        .container {
+            padding: 50px;
+            text-align: center;
+        }
+
+        .container h2 {
+            color: #6495ED; /* Cornflower blue */
+            margin-bottom: 10px;
+        }
+
+        .container p {
+            color: #555;
+            font-size: 18px;
+            margin-bottom: 40px;
+        }
+
+        .roles {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background-color: white;
+            width: 260px;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(100, 149, 237, 0.15); /* Cornflower blue tint */
+            border-top: 4px solid #6495ED; /* Cornflower blue accent */
+        }
+
+        .card h3 {
+            color: #6495ED; /* Cornflower blue */
+        }
+
+        .card p {
+            color: #666;
+            font-size: 15px;
+        }
+
+        .card a {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 10px 20px;
+            background-color: #6495ED; /* Cornflower blue */
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+
+        .card a:hover {
+            background-color: #4A7BE0; /* Darker cornflower blue */
+        }
+
+        footer {
+            margin-top: 60px;
+            padding: 15px;
+            background-color: #6495ED; /* Cornflower blue */
+            color: white;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="navbar">
+        <h1>Radiology Center System</h1>
+    </div>
+
+    <div class="container">
+        <h2>Welcome to the Radiology Management System</h2>
+        <p>
+            A unified platform for doctors, radiologists, and patients
+            to manage scan requests, appointments, machines, and reports.
+        </p>
+
+        <div class="roles">
+
+            <div class="card">
+                <h3>Radiologist</h3>
+                <p>
+                    Manage machines, confirm scan appointments,
+                    upload scans, and write medical reports.
+                </p>
+                <a href="/radiologist/">Enter</a>
+            </div>
+
+            <div class="card">
+                <h3>Doctor</h3>
+                <p>
+                    Request scans, review reports,
+                    and follow up on patient results.
+                </p>
+                <a href="#">Enter</a>
+            </div>
+
+            <div class="card">
+                <h3>Patient</h3>
+                <p>
+                    View scan appointments,
+                    access reports, and download results.
+                </p>
+                <a href="#">Enter</a>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        © 2025 Radiology Center – Hospital Information System
+    </footer>
+
+</body>
+</html>

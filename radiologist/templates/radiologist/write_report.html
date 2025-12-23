@@ -1,0 +1,35 @@
+{% extends 'radiologist/base.html' %}
+
+{% block content %}
+<h1>Write Scan Report</h1>
+
+<p>
+    <strong>Patient:</strong>
+    {{ reservation.scan_request.patient.user.username }}
+</p>
+
+<p>
+    <strong>Scan Type:</strong>
+    {{ reservation.scan_request.scan_type }}
+</p>
+
+<p>
+    <strong>Scheduled Time:</strong>
+    {{ reservation.start_time }} → {{ reservation.end_time }}
+</p>
+
+<hr>
+
+<form method="POST" enctype="multipart/form-data">
+    {% csrf_token %}
+
+    <label>Report:</label><br>
+    {{ form.report_text }}<br><br>
+
+    <label>Upload Scan File:</label><br>
+    {{ form.scan_file }}<br><br>
+
+    <button type="submit">Submit Report</button>
+</form>
+
+{% endblock %}

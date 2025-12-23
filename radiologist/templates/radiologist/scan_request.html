@@ -1,0 +1,40 @@
+{% extends 'radiologist/base.html' %}
+
+{% block content %}
+<h1>Scan Requests</h1>
+
+<table border="1" cellpadding="8">
+    <tr>
+        <th>Status</th>
+        <th>Patient</th>
+        <th>Scan Type</th>
+        <th>Doctor</th>
+        <th>Action</th>
+    </tr>
+
+    {% for request in requests %}
+    <tr>
+        <td>
+            {% if request.is_completed %}
+                ✔ Done
+            {% else %}
+                ⏳ Pending
+            {% endif %}
+        </td>
+
+        <td>{{ request.patient.user.username }}</td>
+        <td>{{ request.scan_type }}</td>
+        <td>{{ request.doctor.user.username }}</td>
+
+        <td>
+            <a href="{% url 'reserve_scan' request.id %}">Proceed</a>
+        </td>
+    </tr>
+    {% empty %}
+    <tr>
+        <td colspan="5">No scan requests</td>
+    </tr>
+    {% endfor %}
+</table>
+
+{% endblock %}

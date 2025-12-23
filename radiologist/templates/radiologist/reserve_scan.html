@@ -1,0 +1,36 @@
+{% extends 'radiologist/base.html' %}
+
+{% block content %}
+<h1>Reserve Scan Appointment</h1>
+
+<p><strong>Patient ID:</strong> {{ scan_request.patientID }}</p>
+<p><strong>Scan Type:</strong> {{ scan_request.ScanType }}</p>
+
+<form method="post">
+    {% csrf_token %}
+
+    <label>Choose Machine</label><br>
+    <select name="machine_id" required>
+        {% for machine in machines %}
+            <option value="{{ machine.id }}">
+                {{ machine.Mtype }} | {{ machine.MLocation }}
+            </option>
+        {% endfor %}
+    </select>
+
+    <br><br>
+
+    <label>Start Time</label><br>
+    <input type="datetime-local" name="start_time" required>
+
+    <br><br>
+
+    <label>End Time</label><br>
+    <input type="datetime-local" name="end_time" required>
+
+    <br><br>
+
+    <button type="submit">Confirm Reservation</button>
+</form>
+
+{% endblock %}

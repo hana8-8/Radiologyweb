@@ -1,0 +1,125 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: white; /* Changed to white */
+    margin: 0;
+    color: #333; /* Dark text for readability */
+}
+
+.navbar {
+    background-color: #6495ED; /* Cornflower blue */
+    padding: 15px;
+}
+
+.navbar h2 {
+    color: white; /* Changed to white */
+    display: inline;
+    margin-right: 20px;
+}
+
+.navbar a {
+    color: white; /* Changed to white */
+    margin-right: 15px;
+    text-decoration: none;
+}
+
+.navbar a:hover {
+    color: #f0f0f0; /* Slightly gray on hover */
+}
+
+.content {
+    padding: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border: 2px solid #6495ED; /* Cornflower blue border */
+}
+
+th, td {
+    border: 1px solid #6495ED; /* Cornflower blue borders */
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #6495ED; /* Cornflower blue header */
+    color: white; /* Changed to white */
+}
+
+tr:nth-child(even) {
+    background-color: #f8f9fa; /* Light gray for even rows */
+}
+
+.cards {
+    display: flex;
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    width: 200px;
+    box-shadow: 0 0 10px rgba(100, 149, 237, 0.2); /* Cornflower blue shadow */
+    border-top: 4px solid #6495ED; /* Cornflower blue top border */
+}
+
+.card h3 {
+    color: #6495ED; /* Cornflower blue headings */
+}
+
+/* Buttons */
+button, .btn {
+    background-color: #6495ED; /* Cornflower blue */
+    color: white; /* Changed to white */
+    border: none;
+    padding: 8px 16px;
+    cursor: pointer;
+    border-radius: 3px;
+}
+
+button:hover, .btn:hover {
+    background-color: #4A7BE0; /* Darker cornflower blue */
+}
+
+/* Form elements */
+input, select, textarea {
+    border: 1px solid #6495ED;
+    padding: 8px;
+    border-radius: 3px;
+    background-color: white;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: 2px solid #6495ED;
+    border-color: #6495ED;
+}
+
+/* Links in content */
+.content a {
+    color: #6495ED;
+    text-decoration: none;
+}
+
+.content a:hover {
+    text-decoration: underline;
+    color: #4A7BE0;
+}
+
+/* Footer style */
+.footer {
+    background-color: #6495ED;
+    color: white; /* Changed to white */
+    padding: 15px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* Logo styles */
+.navbar-logo {
+    height: 40px;
+    width: auto;
+    vertical-align: middle;
+    margin-right: 10px;
+}
